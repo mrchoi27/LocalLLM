@@ -1,0 +1,9 @@
+.venv
+gemma-4-e4b
+korean-english-1m
+qwen3-1.7b
+.Trash-*
+.ipynb_*
+*.Trash
+*.tar
+*.tar.gz

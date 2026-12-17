@@ -1,0 +1,19 @@
+services:
+  open-webui:
+    image: openwebui/open-webui
+    container_name: open-webui
+    ports:
+      # Maps host port 8080 to container port 8080
+      - "8080:8080"
+    volumes:
+      # Persistent storage for configuration and data
+      - open-webui:/app/backend/data
+    # Restart policy strictly follows the inspected container setting
+    restart: "no"
+    environment: {}
+
+
+volumes:
+  open-webui:
+    # Driver and options are usually defaulted, but defined here for clarity
+    driver: local
