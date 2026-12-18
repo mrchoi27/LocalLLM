@@ -7,3 +7,4 @@ qwen3-1.7b
 *.Trash
 *.tar
 *.tar.gz
+.env

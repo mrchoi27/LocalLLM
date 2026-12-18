@@ -1,0 +1,25 @@
+{
+  "disableAutoMode": "disable",
+  "disableClaudeAiConnectors": true,
+  "model": "gemma4:latest",
+  "env": {
+    "ANTHROPIC_BASE_URL": "http://host.docker.internal:11434",
+    "ANTHROPIC_API_KEY": "",
+    "ANTHROPIC_AUTH_TOKEN": "ollama",
+    "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
+    "ANTHROPIC_DEFAULT_MODEL": "gemma4:latest"
+  },
+  "availableModels": [
+    "gemma4:latest"
+  ],
+  "modelPicker": {
+    "replaceBuiltInOptions": true,
+    "options": [
+      {
+        "model": "gemma4:latest",
+        "label": "Gemma 4 E4B",
+        "description": "Ollama 모델"
+      }
+    ]
+  }
+}
